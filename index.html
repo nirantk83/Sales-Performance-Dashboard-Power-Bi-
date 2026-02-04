@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pulse - Social App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-icon">⚡</span>
+        <span class="brand-name">Pulse</span>
+      </div>
+      <nav class="nav">
+        <button class="nav-item active">Home</button>
+        <button class="nav-item">Explore</button>
+        <button class="nav-item">Notifications</button>
+        <button class="nav-item">Messages</button>
+        <button class="nav-item">Bookmarks</button>
+        <button class="nav-item">Profile</button>
+      </nav>
+      <button class="cta">Post</button>
+      <div class="profile-card">
+        <div class="avatar">AJ</div>
+        <div>
+          <div class="profile-name">Alex Johnson</div>
+          <div class="profile-handle">@alexj</div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="header">
+        <h1>Home</h1>
+        <div class="header-actions">
+          <button class="icon-button" aria-label="Search">
+            🔍
+          </button>
+          <button class="icon-button" aria-label="Settings">
+            ⚙️
+          </button>
+        </div>
+      </header>
+
+      <section class="composer">
+        <div class="avatar">AJ</div>
+        <div class="composer-body">
+          <textarea id="post-input" placeholder="What's happening?" maxlength="280"></textarea>
+          <div class="composer-actions">
+            <div class="composer-info">
+              <span id="char-count">0</span>/280
+            </div>
+            <button id="post-button" class="cta">Post</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="feed" id="feed">
+        <article class="post">
+          <div class="avatar">ML</div>
+          <div class="post-content">
+            <div class="post-header">
+              <span class="name">Maya Lin</span>
+              <span class="handle">@maya</span>
+              <span class="time">· 2h</span>
+            </div>
+            <p>Just shipped a new design system update—dark mode looks stunning!</p>
+            <div class="post-actions">
+              <button>💬 42</button>
+              <button>🔁 12</button>
+              <button>❤️ 210</button>
+              <button>↗️</button>
+            </div>
+          </div>
+        </article>
+        <article class="post">
+          <div class="avatar">RS</div>
+          <div class="post-content">
+            <div class="post-header">
+              <span class="name">Ravi Singh</span>
+              <span class="handle">@ravi</span>
+              <span class="time">· 5h</span>
+            </div>
+            <p>Goal: 10k steps before lunch. Anyone joining the walk challenge?</p>
+            <div class="post-actions">
+              <button>💬 18</button>
+              <button>🔁 9</button>
+              <button>❤️ 88</button>
+              <button>↗️</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <aside class="right">
+      <div class="card">
+        <h2>Trends for you</h2>
+        <ul>
+          <li>
+            <span>#DesignOps</span>
+            <small>12.4k posts</small>
+          </li>
+          <li>
+            <span>#RemoteWork</span>
+            <small>8.9k posts</small>
+          </li>
+          <li>
+            <span>#AIProduct</span>
+            <small>6.1k posts</small>
+          </li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Who to follow</h2>
+        <div class="follow">
+          <div class="avatar">KD</div>
+          <div>
+            <div class="name">Kai Doe</div>
+            <div class="handle">@kaidoe</div>
+          </div>
+          <button class="outline">Follow</button>
+        </div>
+        <div class="follow">
+          <div class="avatar">NT</div>
+          <div>
+            <div class="name">Nina Tran</div>
+            <div class="handle">@ninat</div>
+          </div>
+          <button class="outline">Follow</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
